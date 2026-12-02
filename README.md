@@ -68,6 +68,10 @@ Built and graded in one session from the kit's frozen dev window:
   median −$1.09, min −$3.47, 3/19 positive, max DD 0.52%. When there is no
   leg the bot sits flat and loses almost nothing; when there is one it
   rides it. That is the profile the unseen race window needs.
+- Parent finish: README verification section re-checked by the parent
+  session (no bot change — `main.py` untouched, output byte-identical);
+  grade re-run on the final HEAD, see GRADE.md. Re-grade result:
+  identical `action_log_sha256`, same net PnL +$13.153189, 31 trades.
 
 ## Reproduce the grade
 
